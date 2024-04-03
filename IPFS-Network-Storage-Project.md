@@ -168,6 +168,6 @@
 * * Check Pinata for the Automatically uploaded folder
 
 ## Reflection
-
+I learned a lot about network storage and file centralization while doing this project. For me it was also kind of fun to mess around with transferring files with IPFS, especially with the test demo. I ran into some issues while doing this such as accessing the files from IPFS as well as some connectivity issues however I was able to troubleshoot them, so I would say overall it wasn't too difficult, especially because IPFS had good documentation
 ## Sources
 * [IPFS Documentation](https://docs.ipfs.tech/install/)
